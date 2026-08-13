@@ -196,8 +196,8 @@ All leads are stored in the database with:
 
 For support and inquiries:
 - Email: info@itpbd.com
-- Phone: +880 1234-567890
-- Location: Dhaka, Bangladesh
+- Phone: +880 01715340463
+- Location:Tangail, Dhaka, Bangladesh
 
 ## License
 
