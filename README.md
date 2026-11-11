@@ -1,4 +1,4 @@
-# Social Commission IT Platform Bangladesh
+# IT Platform Bangladesh
 
 A comprehensive online platform for selling software, web applications, and AI agents with a full-featured team dashboard for managing workflow, CRM, scheduling, content publishing, and lead generation.
 
@@ -196,8 +196,8 @@ All leads are stored in the database with:
 
 For support and inquiries:
 - Email: info@itpbd.com
-- Phone: +880 01715340463
-- Location:Tangail, Dhaka, Bangladesh
+- Phone: +880 1234-567890
+- Location: Dhaka, Bangladesh
 
 ## License
 
