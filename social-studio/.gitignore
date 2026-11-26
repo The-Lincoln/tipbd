@@ -1,0 +1,3 @@
+# Local PHP/database and secret configuration
+/social-studio/data/
+/social-studio/.env
